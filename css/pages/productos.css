@@ -1,0 +1,27 @@
+/* Banner superior de la pagina de productos */
+.page-banner {
+  padding: var(--space-2xl) 0 var(--space-xl);
+}
+
+/* Contenedor principal del catalogo */
+.catalog-section {
+  padding-bottom: var(--space-2xl);
+}
+
+/* Ajuste de altura en tarjetas para catalogo */
+.products-page .product-card {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Crecimiento uniforme del cuerpo de tarjeta */
+.products-page .card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+/* Alineacion visual del boton al final */
+.products-page .btn {
+  margin-top: auto;
+}

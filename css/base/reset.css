@@ -1,0 +1,36 @@
+/* Reset global para normalizar estilos del navegador */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Ajustes base de elementos multimedia */
+img,
+picture,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+/* Herencia tipografica para controles de formulario */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Suavizado de scroll cuando se usan anclas */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Estilo base del body */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+}

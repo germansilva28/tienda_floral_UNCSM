@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <!-- Metadatos base del documento -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Floreria Bella Petalo: arreglos florales modernos para cada ocasion."
+    />
+    <title>Floreria Bella Petalo | Inicio</title>
+
+    <!-- Estilos base -->
+    <link rel="stylesheet" href="./css/base/reset.css" />
+    <link rel="stylesheet" href="./css/base/variables.css" />
+    <link rel="stylesheet" href="./css/base/typography.css" />
+
+    <!-- Estilos de layout -->
+    <link rel="stylesheet" href="./css/layout/grid.css" />
+    <link rel="stylesheet" href="./css/layout/header.css" />
+    <link rel="stylesheet" href="./css/layout/footer.css" />
+
+    <!-- Estilos de componentes -->
+    <link rel="stylesheet" href="./css/components/buttons.css" />
+    <link rel="stylesheet" href="./css/components/cards.css" />
+
+    <!-- Estilos especificos de pagina -->
+    <link rel="stylesheet" href="./css/pages/home.css" />
+
+    <!-- Estilos responsive globales -->
+    <link rel="stylesheet" href="./css/responsive/media-queries.css" />
+  </head>
+  <body>
+    <!-- Encabezado principal del sitio -->
+    <header class="main-header">
+      <div class="container header-content">
+        <a href="./index.html" class="brand-logo">Bella Petalo</a>
+        <nav class="main-nav" aria-label="Navegacion principal">
+          <ul class="nav-list">
+            <li><a href="./index.html" class="is-active">Inicio</a></li>
+            <li><a href="./pages/productos.html">Productos</a></li>
+            <li><a href="./pages/nosotros.html">Nosotros</a></li>
+            <li><a href="./pages/contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Contenido principal de la pagina -->
+    <main>
+      <!-- Seccion hero con llamada principal -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <article class="hero-copy">
+            <p class="hero-tag">Flores con diseno artesanal</p>
+            <h1>Regala emociones con arreglos unicos</h1>
+            <p>
+              Diseñamos bouquets para cumpleaños, bodas y momentos especiales
+              con flores frescas seleccionadas cada dia.
+            </p>
+            <div class="hero-actions">
+              <a href="./pages/productos.html" class="btn btn-primary"
+                >Ver catalogo</a
+              >
+              <a href="./pages/contacto.html" class="btn btn-secondary"
+                >Pedir asesoria</a
+              >
+            </div>
+          </article>
+          <div class="hero-visual" role="img" aria-label="Arreglo floral elegante"></div>
+        </div>
+      </section>
+
+      <!-- Seccion de productos destacados -->
+      <section class="featured-section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Productos destacados</h2>
+            <a href="./pages/productos.html" class="btn btn-outline"
+              >Explorar todos</a
+            >
+          </div>
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="card-image card-image-rose"></div>
+              <div class="card-body">
+                <h3>Rosas Clasicas</h3>
+                <p>Arreglo romantico de 12 rosas rojas con follaje premium.</p>
+                <a href="./pages/productos.html" class="btn btn-text">Ver mas</a>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="card-image card-image-spring"></div>
+              <div class="card-body">
+                <h3>Primavera Suave</h3>
+                <p>Combinacion pastel de lirios y claveles para sorprender.</p>
+                <a href="./pages/productos.html" class="btn btn-text">Ver mas</a>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="card-image card-image-white"></div>
+              <div class="card-body">
+                <h3>Elegancia Blanca</h3>
+                <p>Orquideas blancas en base minimalista para eventos formales.</p>
+                <a href="./pages/productos.html" class="btn btn-text">Ver mas</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de pagina principal -->
+    <footer class="main-footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>Bella Petalo</h4>
+          <p>Flores frescas para transformar cada momento especial.</p>
+        </div>
+        <div>
+          <h4>Navegacion</h4>
+          <ul class="footer-links">
+            <li><a href="./index.html">Inicio</a></li>
+            <li><a href="./pages/productos.html">Productos</a></li>
+            <li><a href="./pages/nosotros.html">Nosotros</a></li>
+            <li><a href="./pages/contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <p>WhatsApp: +57 300 000 0000</p>
+          <p>Email: hola@bellapetalo.com</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

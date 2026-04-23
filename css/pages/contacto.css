@@ -1,0 +1,48 @@
+/* Espaciado del banner en la pagina de contacto */
+.contact-page .page-banner {
+  padding: var(--space-2xl) 0 var(--space-lg);
+}
+
+/* Distribucion principal entre info y formulario */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: var(--space-xl);
+  padding-bottom: var(--space-2xl);
+}
+
+/* Bloques con estilo de tarjeta suave */
+.contact-info,
+.contact-form-wrapper {
+  background-color: var(--color-surface);
+  border: 1px solid #f3dce3;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+  padding: var(--space-lg);
+}
+
+/* Estructura vertical del formulario */
+.contact-form {
+  display: grid;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+/* Campos de formulario unificados */
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  border: 1px solid #e7d3da;
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 0.75rem;
+  background-color: #fffdfd;
+}
+
+/* Enfoque visual para accesibilidad */
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: 2px solid #f2b9c9;
+  border-color: #f2b9c9;
+}

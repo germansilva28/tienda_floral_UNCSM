@@ -1,0 +1,52 @@
+/* Tarjeta reusable para productos */
+.product-card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid #f6dce4;
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+}
+
+/* Imagen decorativa de la tarjeta */
+.card-image {
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Paletas de imagen simuladas sin usar JavaScript */
+.card-image-rose {
+  background-image: linear-gradient(135deg, #f6a8bd, #d86e8f);
+}
+
+.card-image-spring {
+  background-image: linear-gradient(135deg, #f7d6df, #c7e6cf);
+}
+
+.card-image-white {
+  background-image: linear-gradient(135deg, #ffffff, #dae4df);
+}
+
+.card-image-tulip {
+  background-image: linear-gradient(135deg, #ffcad8, #ffd7b8);
+}
+
+.card-image-sun {
+  background-image: linear-gradient(135deg, #ffe17c, #f4b760);
+}
+
+.card-image-orchid {
+  background-image: linear-gradient(135deg, #d6b6ea, #bfa4e3);
+}
+
+/* Cuerpo interno de la tarjeta */
+.card-body {
+  padding: var(--space-lg);
+}
+
+/* Precio destacado dentro de la tarjeta */
+.card-price {
+  margin: var(--space-sm) 0 var(--space-md);
+  color: var(--color-primary-dark);
+  font-weight: 700;
+}

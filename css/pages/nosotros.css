@@ -1,0 +1,26 @@
+/* Estilo de la pagina sobre nosotros */
+.about-page .page-banner {
+  padding: var(--space-2xl) 0 var(--space-lg);
+}
+
+/* Grid interno para historia, mision y vision */
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-lg);
+  padding-bottom: var(--space-2xl);
+}
+
+/* Tarjetas de contenido institucional */
+.about-card {
+  background-color: var(--color-surface);
+  border: 1px solid #f3dce3;
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+/* Titulos internos de tarjetas institucionales */
+.about-card h2 {
+  color: var(--color-primary-dark);
+}

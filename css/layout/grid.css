@@ -1,0 +1,27 @@
+/* Contenedor central para todas las secciones */
+.container {
+  width: min(100% - 2rem, var(--max-width));
+  margin-inline: auto;
+}
+
+/* Grid utilitario para contenido hero */
+.hero-grid {
+  display: grid;
+  gap: var(--space-xl);
+  align-items: center;
+  grid-template-columns: 1.1fr 0.9fr;
+}
+
+/* Grid para secciones de tarjetas */
+.product-grid {
+  display: grid;
+  gap: var(--space-lg);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Grid utilitario del footer */
+.footer-grid {
+  display: grid;
+  gap: var(--space-lg);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}

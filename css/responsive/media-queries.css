@@ -1,0 +1,77 @@
+/* Breakpoint de escritorio reducido y tablet horizontal */
+@media (max-width: 992px) {
+  /* Ajuste del grid general de productos */
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Ajuste de hero para pantallas medianas */
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Ajuste institucional en dos columnas */
+  .about-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Ajuste formulario/info en una columna */
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Breakpoint de tablet vertical y moviles grandes */
+@media (max-width: 768px) {
+  /* Header en formato vertical */
+  .header-content {
+    flex-direction: column;
+    justify-content: center;
+    padding: var(--space-sm) 0;
+    gap: var(--space-sm);
+  }
+
+  /* Menu en linea con salto automatico */
+  .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* Seccion de titulo y boton en columna */
+  .section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-sm);
+  }
+
+  /* Footer en una sola columna */
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Grid institucional en una columna */
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Breakpoint de moviles pequeños */
+@media (max-width: 576px) {
+  /* Catalogo y destacados en columna */
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Botones del hero en columna */
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  /* Campos de formulario con mayor area tactil */
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea {
+    padding: 0.75rem 0.85rem;
+  }
+}
